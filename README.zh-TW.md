@@ -61,4 +61,4 @@ python3 -m unittest discover -s tests
 
 ## 授權
 
-[PolyForm Noncommercial 1.0.0](LICENSE)。個人、研究、教學及其他非商業用途可免費使用；本授權不允許商業使用，需要商用授權請到 https://github.com/Venturo-Agent/batch-ledger/issues 開一則議題洽談。
+MIT
